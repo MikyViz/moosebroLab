@@ -1,5 +1,9 @@
+<script lang="ts">
+import { RouterLink, RouterView } from 'vue-router'
+import { Analytics } from '@vercel/analytics/vue';</script>
 <template>
   <div class="app-shell">
+    <Analytics />
     <header class="topbar">
       <nav class="nav">
         <RouterLink to="/" class="brand">MoosebroLab</RouterLink>
